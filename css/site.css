@@ -130,4 +130,6 @@ body.home { font-size: 16px; line-height: 1.6; }
 /* hero: longer three-line headline; the image keeps the earlier frame (1600 x 888) and fills it */
 .hero h1 { font-size: 54px; }
 .hero figure img { aspect-ratio: 1600 / 888; object-fit: cover; }
+/* hero video: full 16:9 frame, nothing cropped (captions sit at the bottom) */
+.hero figure video { display: block; width: 100%; height: auto; aspect-ratio: 16 / 9; object-fit: contain; background: var(--soft); border-radius: 22px; border: 1px solid var(--line); }
 @media (max-width: 760px) { .hero h1 { font-size: 40px; } }
